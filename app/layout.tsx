@@ -10,15 +10,8 @@ import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
 import LinearProgress from '@mui/material/LinearProgress';
 import type { Branding } from '@toolpad/core/AppProvider';
 import { createTheme } from '@mui/material/styles';
-import FolderIcon from '@mui/icons-material/Folder';
-import DescriptionIcon from '@mui/icons-material/Description';
 
-import VerifiedIcon from '@mui/icons-material/Verified';            // calidad
-import SpeedIcon from '@mui/icons-material/Speed';                  // performance
-import SecurityIcon from '@mui/icons-material/Security';            // ciberseguridad
-import CloudIcon from '@mui/icons-material/Cloud';                  // nube-devsecops-cadena-de-suministro
-import LanguageIcon from '@mui/icons-material/Language';            // web-movil
-import PrivacyTipIcon from '@mui/icons-material/PrivacyTip';        // datos-privacidad
+import VerifiedIcon from '@mui/icons-material/Verified';
 import SettingsSuggestIcon from '@mui/icons-material/SettingsSuggest';
 
 
@@ -45,14 +38,14 @@ const BRANDING: Branding = {
   title: 'Calidad y seguridad del software',
   logo: (
     <Image
-      src="https://upload.wikimedia.org/wikipedia/commons/1/15/Escudo_de_la_universidad_Mariano_G%C3%A1lvez_Guatemala.svg"        // coloca logo.svg en /public
+      src="https://upload.wikimedia.org/wikipedia/commons/1/15/Escudo_de_la_universidad_Mariano_G%C3%A1lvez_Guatemala.svg"
       alt="Logo"
       width={28}
       height={28}
       priority
     />
   ),
-  homeUrl: '/',              // opcional: a dónde navega al hacer clic
+  homeUrl: '/',
 };
 
 const customTheme = createTheme({

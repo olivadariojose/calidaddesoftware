@@ -13,8 +13,7 @@ import CardActions from "@mui/material/CardActions";
 import Link from "@mui/material/Link";
 import Divider from "@mui/material/Divider";
 import CssBaseline from "@mui/material/CssBaseline";
-import { createTheme, ThemeProvider } from "@mui/material/styles";
-import Grid from "@mui/material/Grid"; // Grid v3 API (uses `size`)
+import Grid from "@mui/material/Grid"; 
 
 
 const ITEMS = [

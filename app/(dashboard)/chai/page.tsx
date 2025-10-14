@@ -1,3 +1,5 @@
+// C:\Users\oliva\Desktop\calidaddelsoftware\app\(dashboard)\chai\page.tsx
+
 'use client';
 
 import AppBar from '@mui/material/AppBar';

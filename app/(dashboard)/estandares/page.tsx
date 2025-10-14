@@ -30,7 +30,6 @@ import { ThemeProvider, createTheme, responsiveFontSizes } from '@mui/material/s
 
 
 
-// Utilidades de UI
 function Section({ id, title, subtitle, children }: { id: string; title: string; subtitle?: string; children: React.ReactNode }) {
   return (
     <Box id={id} component="section" sx={{ py: { xs: 6, md: 10 } }}>
@@ -57,7 +56,6 @@ export default function Page() {
   return (
     <>
 
-      {/* Header */}
       <AppBar position="sticky" color="default" elevation={0}>
         <Toolbar sx={{ gap: 2 }}>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
@@ -366,7 +364,7 @@ export default function Page() {
 
 
 
-      {/* Footer */}
+      {/* Footer PENDIENTE */}
       <Box component="footer" sx={{ py: 4 }}>
 
       </Box>
